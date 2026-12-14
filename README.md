@@ -2,7 +2,7 @@
 
 A single-page link hub: one URL for Instagram, Threads and YouTube bios that splits traffic
 between the English side (AliExpress desk picks, free and paid tools on Gumroad, long-form
-guides) and the Korean side (Coupang Partners picks, blog).
+guides) and the Korean side (Coupang Partners picks).
 
 `index.html` is the whole site. 36 KB, one file, **no script, no webfont, no image**
 (icons are inline SVG), so it renders instantly on a phone and needs no build step.
@@ -19,9 +19,9 @@ the page has no logic to test, only markup and links.
 | Desk picks (AliExpress) | 5 items — USB-C hub, keyboard, vertical mouse, charger, light bar |
 | Tools & templates | 3 free calculators + 9 paid calculators/planners on Gumroad |
 | Guides | index of the long-form articles, plus one article deep link |
-| 한국 — 쿠팡 파트너스 & 블로그 | 2 product picks and the blog |
+| 한국 — 쿠팡 파트너스 | 2 product picks |
 
-22 cards, all opening in a new tab. Prices are deliberately absent: coupon and sale prices
+21 cards, all opening in a new tab. Prices are deliberately absent: coupon and sale prices
 change daily, so the page sends people to the live listing instead of printing a number
 that is wrong by tomorrow.
 
@@ -57,5 +57,4 @@ is what keeps it fast.
 
 ## License
 
-No license file, all rights reserved by default. Add one before publishing if the page is
-meant to be reusable.
+MIT — Copyright (c) 2026 Yunseo. See `LICENSE`.
